@@ -1,0 +1,50 @@
+[
+  {
+    "id": "riverside-sub-1",
+    "projectId": "riverside-medical",
+    "item": "Acoustical Ceiling Tile — Armstrong Ultima 1911",
+    "status": "Pending Review"
+  },
+  {
+    "id": "riverside-sub-2",
+    "projectId": "riverside-medical",
+    "item": "Joint Sealant — Sika Sikaflex-1a",
+    "status": "Approved"
+  },
+  {
+    "id": "riverside-sub-3",
+    "projectId": "riverside-medical",
+    "item": "Nurse Call Station Ceiling Backing",
+    "status": "Revise & Resubmit"
+  },
+  {
+    "id": "lakeside-sub-1",
+    "projectId": "lakeside-office",
+    "item": "Hollow Metal Door Frames — Ceco Series 300",
+    "status": "Approved"
+  },
+  {
+    "id": "lakeside-sub-2",
+    "projectId": "lakeside-office",
+    "item": "Interior Paint System — Sherwin-Williams ProMar 200",
+    "status": "Pending Review"
+  },
+  {
+    "id": "harbor-sub-1",
+    "projectId": "harbor-logistics",
+    "item": "Ready-Mix Concrete Mix Design — 4000 psi",
+    "status": "Approved"
+  },
+  {
+    "id": "harbor-sub-2",
+    "projectId": "harbor-logistics",
+    "item": "Structural Steel Shop Drawings — W-Shapes",
+    "status": "Pending Review"
+  },
+  {
+    "id": "harbor-sub-3",
+    "projectId": "harbor-logistics",
+    "item": "Steel Bolted Connections — ASTM A325",
+    "status": "Revise & Resubmit"
+  }
+]

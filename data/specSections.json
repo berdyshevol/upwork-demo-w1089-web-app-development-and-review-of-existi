@@ -1,0 +1,44 @@
+[
+  {
+    "id": "riverside-09-51-00",
+    "projectId": "riverside-medical",
+    "code": "09 51 00",
+    "title": "Acoustical Ceilings",
+    "text": "Provide and install acoustical panel ceiling systems in patient corridors, nurse stations, and consult rooms. Panels shall achieve a minimum NRC of 0.70 and CAC of 35, Class A fire rating per ASTM E1264. Suspension system shall be 15/16-inch exposed tee, fully coordinated with mechanical and electrical rough-in above ceiling. Provide manufacturer data, acoustic test reports, and a reflected ceiling coordination drawing for review."
+  },
+  {
+    "id": "riverside-07-92-00",
+    "projectId": "riverside-medical",
+    "code": "07 92 00",
+    "title": "Joint Sealants",
+    "text": "Furnish single-component, low-modulus, non-sag polyurethane sealant for exterior control joints and interior wet-area joints in patient wings. Sealant must meet ASTM C920 Type S, Grade NS, Class 25 and carry antimicrobial certification suitable for healthcare occupancies. Submit product data, color chart, and compatibility test results with adjacent substrates."
+  },
+  {
+    "id": "lakeside-08-11-00",
+    "projectId": "lakeside-office",
+    "code": "08 11 00",
+    "title": "Metal Doors and Frames",
+    "text": "Provide hollow metal doors and frames for all tenant corridor and stairwell openings on floors 4 through 12. Doors shall be 18-gauge, Level 3/Model 2 per ANSI/SDI A250.8, factory-primed, with 90-minute fire rating at stair enclosures. Frames shall be knock-down, drywall type, 16-gauge minimum. Submit shop drawings showing hardware preparations and fire-label locations."
+  },
+  {
+    "id": "lakeside-09-91-00",
+    "projectId": "lakeside-office",
+    "code": "09 91 00",
+    "title": "Painting",
+    "text": "Provide interior painting system for gypsum board partitions and ceilings in common corridors and the ground-floor lobby: one coat primer-sealer plus two finish coats, eggshell sheen, low-VOC per SCAQMD Rule 1113. Submit product data, VOC compliance documentation, and a physical drawdown of the approved color, Lakeside Slate SW 7671, for owner sign-off."
+  },
+  {
+    "id": "harbor-03-30-00",
+    "projectId": "harbor-logistics",
+    "code": "03 30 00",
+    "title": "Cast-in-Place Concrete",
+    "text": "Provide ready-mix concrete for the warehouse floor slab and dock apron, 4,000 psi minimum at 28 days, fiber-reinforced, with a troweled finish suitable for forklift traffic. Submit mix design, aggregate source certifications, and slump/air-entrainment test parameters for the batch plant supplying this pour sequence."
+  },
+  {
+    "id": "harbor-05-12-00",
+    "projectId": "harbor-logistics",
+    "code": "05 12 00",
+    "title": "Structural Steel Framing",
+    "text": "Furnish and erect structural steel framing for the high-bay warehouse, W-shape columns and beams per AISC 360, ASTM A992 material, bolted moment connections at the crane runway per ASTM A325. Submit shop drawings, connection calculations stamped by a licensed engineer, and mill certificates for primary members."
+  }
+]

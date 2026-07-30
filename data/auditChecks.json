@@ -1,0 +1,32 @@
+[
+  {
+    "id": "key-client-side",
+    "label": "API key lives only in the visitor's browser — read from localStorage, never sent to our server or baked into the bundle",
+    "ref": "lib/byok.ts:19",
+    "status": "pass"
+  },
+  {
+    "id": "streaming",
+    "label": "Draft text streams token-by-token as the model generates it, not as one blocking response",
+    "ref": "lib/llm.ts:101-103",
+    "status": "pass"
+  },
+  {
+    "id": "retry-429",
+    "label": "Rate-limit (HTTP 429) responses trigger automatic retry with exponential backoff before giving up",
+    "ref": "lib/llm.ts:112",
+    "status": "pass"
+  },
+  {
+    "id": "seeded-fallback",
+    "label": "No key configured or a live provider error still returns a complete seeded draft — never a blank screen or crash",
+    "ref": "lib/draft.ts:6",
+    "status": "pass"
+  },
+  {
+    "id": "project-isolation",
+    "label": "Submittal register and generated drafts are scoped per project — switching projects clears the previous draft",
+    "ref": "components/dashboard.tsx:55-61",
+    "status": "pass"
+  }
+]

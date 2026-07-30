@@ -1,0 +1,17 @@
+[
+  {
+    "id": "riverside-medical",
+    "name": "Riverside Medical — Phase 2",
+    "client": "Meridian Health Systems"
+  },
+  {
+    "id": "lakeside-office",
+    "name": "Lakeside Office Tower",
+    "client": "Brackett Commercial Partners"
+  },
+  {
+    "id": "harbor-logistics",
+    "name": "Harbor Logistics Hub",
+    "client": "Port Authority of Cedar Bay"
+  }
+]
