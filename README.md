@@ -1,5 +1,10 @@
 # Submittal Copilot
 
+## Live demo
+
+https://upwork-demo-w1089-web-app-developme.vercel.app
+
+
 A B2B demo for construction project managers and subcontractors: pick a seeded project, review its submittal register, and draft a structured submittal from a spec section with a streaming LLM call — plus a self-audit panel that shows the security/cost controls around that integration with `file:line` evidence.
 
 ## What it demonstrates
